@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | My Portfolio</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Leaflet Map CSS -->
+    <link rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="map.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="home.html" class="logo">MY<span>PORTFOLIO.</span></a>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<section class="page-heading">
+    <p class="gold-text">LET'S CONNECT</p>
+    <h1>Contact <span>Me</span></h1>
+    <p>Feel free to contact me through my information below.</p>
+</section>
+
+<section class="contact-section">
+
+    <div class="info-card">
+        <h2>Contact Information</h2>
+        <p><strong>Email:</strong> wawaarbues@gmail.com</p>
+        <p><strong>Facebook:</strong> David Jefferson Arbues</p>
+        <p><strong>Location:</strong> Bukidnon, Philippines</p>
+        <p><strong>School:</strong> Northern Bukidnon State College</p>
+    </div>
+
+    <div class="info-card">
+        <h2>Send Me a Message</h2>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5"
+                      required></textarea>
+            <button type="submit" class="btn">Submit Message</button>
+        </form>
+        <p id="formMessage"></p>
+    </div>
+
+</section>
+
+<section class="section">
+    <p class="gold-text">EXPLORE MY AREA</p>
+    <h2>My Location Map</h2>
+    <p>Explore important places around Manolo Fortich, Bukidnon.</p>
+
+    <div id="map"></div>
+    <p id="mapStatus">Loading map locations...</p>
+</section>
+
+<footer>
+    <p>© 2026 Your Name | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
